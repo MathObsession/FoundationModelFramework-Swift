@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key>
+  <string>Foundation Voice Assistant</string>
+  <key>CFBundleDisplayName</key>
+  <string>Foundation Voice Assistant</string>
+  <key>CFBundleIdentifier</key>
+  <string>com.local.foundationchatbot.voiceassistant</string>
+  <key>CFBundleVersion</key>
+  <string>1</string>
+  <key>CFBundleShortVersionString</key>
+  <string>1.0</string>
+  <key>CFBundleExecutable</key>
+  <string>FoundationChatBotApp</string>
+  <key>CFBundlePackageType</key>
+  <string>APPL</string>
+  <key>LSMinimumSystemVersion</key>
+  <string>16.0</string>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>This app needs microphone access to transcribe your voice.</string>
+  <key>NSSpeechRecognitionUsageDescription</key>
+  <string>This app uses Speech Recognition to convert your voice into text.</string>
+  <key>NSCameraUsageDescription</key>
+  <string>This app shows a small camera preview.</string>
+</dict>
+</plist>
